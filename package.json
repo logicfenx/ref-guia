@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/ref-guia",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a ref-guia",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/ref-guia.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://mejorhistoria.com/ref/"
+    },
+    "homepage": "https://mejorhistoria.com/ref/"
+}
